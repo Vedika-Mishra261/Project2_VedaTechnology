@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Veda Technology logo mark</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="13" fill="#0F4C4A"/>
+  <path d="M10 13h7l7 17 7-17h7L27 38h-6L10 13Z" fill="url(#g)"/>
+  <path d="M30.5 13h7L33 24.5 30.5 13Z" fill="#fff" opacity=".85"/>
+</svg>
